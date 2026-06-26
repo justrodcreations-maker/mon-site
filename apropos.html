@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8">
+    <title>À propos</title>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+
+      body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        color: #333;
+      }
+
+      nav {
+        background-color: #1a1a2e;
+        padding: 15px 30px;
+        display: flex;
+        gap: 20px;
+      }
+
+      nav a {
+        color: white;
+        text-decoration: none;
+        font-size: 1em;
+      }
+
+      nav a:hover { color: #e94560; }
+      nav a.actif { color: #e94560; font-weight: bold; }
+
+      header {
+        background-color: #16213e;
+        color: white;
+        text-align: center;
+        padding: 60px 20px;
+      }
+
+      header h1 { font-size: 2.5em; }
+
+      main {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 0 20px;
+      }
+
+      .carte {
+        background: white;
+        border-radius: 10px;
+        padding: 25px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      }
+
+      .carte h2 { color: #e94560; margin-bottom: 10px; }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        background-color: #1a1a2e;
+        color: #aaa;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="apropos.html" class="actif">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <header>
+      <h1>À propos</h1>
+    </header>
+
+    <main>
+      <div class="carte">
+        <h2>Mon parcours</h2>
+        <p>J'apprends le développement web depuis peu. HTML, CSS, et bientôt JavaScript !</p>
+      </div>
+      <div class="carte">
+        <h2>Mes centres d'intérêt</h2>
+        <p>Musique, culture, technologie... et le gwoka 🥁</p>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2026 Mon Site</p>
+    </footer>
+
+  </body>
+</html>
